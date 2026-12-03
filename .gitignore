@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+
+# Local cloned dependency
+JobSpy/
+
+# Generated data & exports
+*.csv
+*.xlsx
+*.jsonl
+
+# Secrets & API keys
+.env
